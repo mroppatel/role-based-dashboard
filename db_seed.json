@@ -1,0 +1,245 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin User",
+      "email": "admin@company.com",
+      "role": "admin",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "u2",
+      "name": "Normal User",
+      "email": "user@company.com",
+      "role": "user",
+      "createdAt": "2025-01-02T00:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Product 1",
+      "description": "Sample product 1",
+      "price": 11,
+      "category": "A",
+      "stock": 11,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p2",
+      "name": "Product 2",
+      "description": "Sample product 2",
+      "price": 12,
+      "category": "B",
+      "stock": 12,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p3",
+      "name": "Product 3",
+      "description": "Sample product 3",
+      "price": 13,
+      "category": "A",
+      "stock": 13,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p4",
+      "name": "Product 4",
+      "description": "Sample product 4",
+      "price": 14,
+      "category": "B",
+      "stock": 14,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p5",
+      "name": "Product 5",
+      "description": "Sample product 5",
+      "price": 15,
+      "category": "A",
+      "stock": 15,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p6",
+      "name": "Product 6",
+      "description": "Sample product 6",
+      "price": 16,
+      "category": "B",
+      "stock": 16,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p7",
+      "name": "Product 7",
+      "description": "Sample product 7",
+      "price": 17,
+      "category": "A",
+      "stock": 17,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p8",
+      "name": "Product 8",
+      "description": "Sample product 8",
+      "price": 18,
+      "category": "B",
+      "stock": 18,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p9",
+      "name": "Product 9",
+      "description": "Sample product 9",
+      "price": 19,
+      "category": "A",
+      "stock": 19,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p10",
+      "name": "Product 10",
+      "description": "Sample product 10",
+      "price": 20,
+      "category": "B",
+      "stock": 20,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p11",
+      "name": "Product 11",
+      "description": "Sample product 11",
+      "price": 21,
+      "category": "A",
+      "stock": 21,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p12",
+      "name": "Product 12",
+      "description": "Sample product 12",
+      "price": 22,
+      "category": "B",
+      "stock": 22,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p13",
+      "name": "Product 13",
+      "description": "Sample product 13",
+      "price": 23,
+      "category": "A",
+      "stock": 23,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p14",
+      "name": "Product 14",
+      "description": "Sample product 14",
+      "price": 24,
+      "category": "B",
+      "stock": 24,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p15",
+      "name": "Product 15",
+      "description": "Sample product 15",
+      "price": 25,
+      "category": "A",
+      "stock": 25,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p16",
+      "name": "Product 16",
+      "description": "Sample product 16",
+      "price": 26,
+      "category": "B",
+      "stock": 26,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p17",
+      "name": "Product 17",
+      "description": "Sample product 17",
+      "price": 27,
+      "category": "A",
+      "stock": 27,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p18",
+      "name": "Product 18",
+      "description": "Sample product 18",
+      "price": 28,
+      "category": "B",
+      "stock": 28,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p19",
+      "name": "Product 19",
+      "description": "Sample product 19",
+      "price": 29,
+      "category": "A",
+      "stock": 29,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p20",
+      "name": "Product 20",
+      "description": "Sample product 20",
+      "price": 30,
+      "category": "B",
+      "stock": 30,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p21",
+      "name": "Product 21",
+      "description": "Sample product 21",
+      "price": 31,
+      "category": "A",
+      "stock": 31,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p22",
+      "name": "Product 22",
+      "description": "Sample product 22",
+      "price": 32,
+      "category": "B",
+      "stock": 32,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p23",
+      "name": "Product 23",
+      "description": "Sample product 23",
+      "price": 33,
+      "category": "A",
+      "stock": 33,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p24",
+      "name": "Product 24",
+      "description": "Sample product 24",
+      "price": 34,
+      "category": "B",
+      "stock": 34,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p25",
+      "name": "Product 25",
+      "description": "Sample product 25",
+      "price": 35,
+      "category": "A",
+      "stock": 35,
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    }
+  ]
+}

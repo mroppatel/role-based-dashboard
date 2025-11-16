@@ -1,0 +1,19 @@
+{
+  "login": {
+    "title": "Iniciar sesi\u00f3n",
+    "email": "Correo",
+    "password": "Contrase\u00f1a",
+    "signin": "Entrar"
+  },
+  "dashboard": "Tablero",
+  "users": "Usuarios",
+  "products": "Productos",
+  "settings": "Ajustes",
+  "logout": "Cerrar sesi\u00f3n",
+  "search": "Buscar",
+  "create": "Crear",
+  "edit": "Editar",
+  "delete": "Eliminar",
+  "no_results": "No se encontraron resultados",
+  "page": "P\u00e1gina"
+}

@@ -1,0 +1,19 @@
+{
+  "login": {
+    "title": "Login",
+    "email": "Email",
+    "password": "Password",
+    "signin": "Sign in"
+  },
+  "dashboard": "Dashboard",
+  "users": "Users",
+  "products": "Products",
+  "settings": "Settings",
+  "logout": "Logout",
+  "search": "Search",
+  "create": "Create",
+  "edit": "Edit",
+  "delete": "Delete",
+  "no_results": "No results found",
+  "page": "Page"
+}
